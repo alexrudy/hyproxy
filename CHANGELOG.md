@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.13.2](https://github.com/alexrudy/hyproxy/compare/v0.13.1...v0.13.2) - 2026-12-23
+
+### Other
+
+- Merge pull request #80 from alexrudy/dependabot/cargo/hyper-1.13.1
+- Merge pull request #82 from alexrudy/dependabot/cargo/tracing-0.1.45
+- *(deps)* bump hyperdriver from 0.12.8 to 0.13.0
+
 ## [0.13.1](https://github.com/alexrudy/hyproxy/compare/v0.13.0...v0.13.1) - 2026-10-11
 
 ### Other
