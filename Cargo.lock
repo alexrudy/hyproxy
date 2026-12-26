@@ -28,19 +28,6 @@ checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 
 [[package]]
 name = "chateau"
-version = "0.4.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "769e6b3ace61a482125c0957f4102e455cee6874bfc62bf1a58019c65903f970"
-dependencies = [
- "pin-project",
- "socket2",
- "tokio",
- "tower",
- "tracing",
-]
-
-[[package]]
-name = "chateau"
 version = "0.5.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "faff72983fcda087e111a997fa5aff6385b747082aa360059a42f389c0fd2de5"
@@ -265,7 +252,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8dece2949b384c6c27383421a9d7d406c1fcde2959f2dd8ad560d7eaf1a032b0"
 dependencies = [
  "bytes",
- "chateau 0.5.2",
+ "chateau",
  "futures-core",
  "futures-util",
  "http",
@@ -284,7 +271,7 @@ name = "hyproxy"
 version = "0.13.2"
 dependencies = [
  "bytes",
- "chateau 0.4.2",
+ "chateau",
  "http",
  "hyper",
  "hyperdriver",
