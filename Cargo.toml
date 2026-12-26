@@ -14,7 +14,7 @@ keywords = ["hyper", "http", "server", "async"]
 
 
 [dependencies]
-hyperdriver = { version = "~0.13.0", default-features = false, optional = true }
+hyperdriver = { version = "~0.14.0", default-features = false, optional = true }
 # Must match the version used by hyperdriver, for `chateau::info::TlsConnectionInfo`.
 chateau = { version = "~0.5.2", default-features = false, optional = true }
 http = "1"
