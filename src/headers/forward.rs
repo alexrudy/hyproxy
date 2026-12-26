@@ -3123,9 +3123,11 @@ mod tests {
             }));
 
         let mut request = http::Request::new(());
-        request
-            .extensions_mut()
-            .insert(TlsConnectionInfo::default());
+        request.extensions_mut().insert(TlsConnectionInfo {
+            server_name: None,
+            validated_server_name: false,
+            alpn: None,
+        });
         assert_eq!(
             service.clone().oneshot(request).await.unwrap(),
             Some(ConnectionScheme(http::uri::Scheme::HTTPS))
