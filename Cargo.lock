@@ -268,7 +268,7 @@ dependencies = [
 
 [[package]]
 name = "hyproxy"
-version = "0.13.2"
+version = "0.13.3"
 dependencies = [
  "bytes",
  "chateau",
