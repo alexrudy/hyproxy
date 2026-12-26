@@ -247,9 +247,9 @@ dependencies = [
 
 [[package]]
 name = "hyperdriver"
-version = "0.13.0"
+version = "0.14.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8dece2949b384c6c27383421a9d7d406c1fcde2959f2dd8ad560d7eaf1a032b0"
+checksum = "a2e8ab0618e78234407902df168df4d42a80bc0fd97f10a8bc2e3c94b4539566"
 dependencies = [
  "bytes",
  "chateau",
